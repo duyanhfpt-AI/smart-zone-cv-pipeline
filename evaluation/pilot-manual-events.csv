@@ -1,0 +1,14 @@
+kind,frame,actor,confidence
+out,218,gray jacket on upper path,clear
+zone_entry,222,black jacket and blue jeans with no paper,clear
+zone_entry,250,black outfit at top polygon edge,uncertain
+out,252,black jacket and blue jeans with no paper,clear
+zone_entry,255,black outfit with white paper,clear
+out,276,black outfit at top polygon edge,clear
+out,287,black outfit with white paper,clear
+zone_entry,449,red jacket,clear
+zone_entry,451,black-brown jacket coming from left,clear
+zone_entry,455,black outfit coming from above,clear
+in,464,black-brown jacket coming from left,clear
+out,486,red jacket,clear
+zone_entry,488,gray-haired pedestrian from right,clear

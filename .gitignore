@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.env
+.env.*
+*.pt
+*.onnx
+*.avi
+*.mp4
+data/*
+evidence/*
+!data/.gitkeep
+!evidence/.gitkeep
+.streamlit/secrets.toml
